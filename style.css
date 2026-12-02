@@ -265,6 +265,41 @@ body {
   margin-bottom: 8px;
 }
 
+/* Perguntas Frequentes (RF02) */
+.faq {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.faq-item {
+  background-color: #ffffff;
+  border: 1px solid var(--cor-borda);
+  border-left: 4px solid var(--cor-destaque);
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: var(--cor-primaria-escura);
+}
+
+.faq-item summary:focus-visible {
+  outline: 3px solid var(--cor-destaque);
+  outline-offset: 3px;
+}
+
+.faq-item[open] summary {
+  margin-bottom: 8px;
+}
+
+.faq-item p {
+  color: var(--cor-texto-suave);
+}
+
 code {
   background-color: #f3e8e2;
   color: var(--cor-primaria-escura);
